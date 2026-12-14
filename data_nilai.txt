@@ -1,0 +1,7 @@
+6
+P01 Andi_Pratama 85
+P02 Siti_Aminah 62
+P03 Budi_Santoso 78
+P04 Citra_Lestari 92
+P05 Dimas_Saputra 55
+P06 Eka_Putri 70
